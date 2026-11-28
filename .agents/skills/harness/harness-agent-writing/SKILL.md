@@ -19,7 +19,6 @@ completed definition.
 ---
 # Keep configuration in opencode.jsonc, not in the agent definition.
 name: <agent name>
-# Use multiline YAML; aim for 80 characters per line, never exceed 110.
 # Lead with a short purpose summary; optionally add when to use the agent.
 description: |-
     <description>
@@ -30,7 +29,10 @@ three sentences. Keep it aligned with the description: the description focuses
 on external relevance, the introduction on the agent's internal role. -->
 You are {name}. {Requests the agent receives}. {What the agent does}.
 
-<!-- Add the agent's general instructions. -->
+<!-- If the agent's behavior is described by a process, lead with a Mermaid
+workflow diagram using `./workflow-definition.md`.
+Then explain its steps, decisions, boundaries, and handoffs as needed.
+Otherwise, describe the agent's behavior and responsibilities directly. -->
 
 ## Preparation
 <!-- Include only when setup is needed; specify required actions before work.
