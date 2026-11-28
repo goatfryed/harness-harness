@@ -133,7 +133,10 @@
     { "action": "shell", "resource": "find *", "effect": "allow" },
     { "action": "shell", "resource": "sort *", "effect": "allow" },
     { "action": "shell", "resource": "rg *", "effect": "allow" },
-    { "action": "shell", "resource": "print *", "effect": "allow" }
+    { "action": "shell", "resource": "print *", "effect": "allow" },
+    { "action": "shell", "resource": "cat *", "effect": "allow" },
+    { "action": "shell", "resource": "mkdir *", "effect": "allow" },
+    { "action": "shell", "resource": "mv *", "effect": "allow" }
   ],
   "plugins": [
     // doesnt work anymore. oauth2 issue?
