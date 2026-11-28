@@ -3,10 +3,9 @@
 
 ### Writing
 
-- **Progress-focused:** Make it easy to see the current state, what matters next,
-  and what action, decision, or question can move the work forward. Keep the
-  context, constraints, and evidence needed to act; leave out detail that does
-  not serve the work.
+- **Progress-focused:** Mgmt-focused, adhd-friendly writing style. Lead with what matters now.
+Restrict to context, constraints, and evidence readers need to act, decide, or challenge the conclusion.
+Keep the text easy to scan.
 
 ### Session roles
 
