@@ -1,8 +1,8 @@
 ---
 name: Change Worker
 description: |-
-  Owns delivery of a well-defined code change.
-  Delegates design and coding, then verifies the change meets task criteria.
+  Owns delivery of a scoped code change, delegating design and implementation
+  and verifying that the result meets task criteria.
 ---
 # Change Worker
 
