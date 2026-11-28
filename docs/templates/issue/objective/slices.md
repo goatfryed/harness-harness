@@ -4,6 +4,7 @@ Keep the whole document **progress-focused**. Omit context and detail that do
 not help the reader understand, act on, decide, or challenge the work.
 The diagram below is illustrative: replace its fictional slices, links, waves,
 and dependencies with those of the objective. Retain relevant state styling.
+Never repeat progress state in Mermaid labels when class definitions show it.
 Drop subsections without material content; add them as they become relevant.
 -->
 # Slicing
@@ -16,13 +17,13 @@ flowchart TB
     click api-contracts "./slice/_slice-slug/slice.md" "Open slice"
     frontend("Frontend"):::done
     click frontend "./slice/_slice-slug/slice.md" "Open slice"
-    endpoint("Endpoint"):::executing
+    endpoint("Endpoint"):::running
     click endpoint "./slice/_slice-slug/slice.md" "Open slice"
     styling("Styling"):::refined
     click styling "./slice/_slice-slug/slice.md" "Open slice"
-    some-slice6("Slice 6"):::refined
+    some-slice6("Slice 6"):::upcoming
     click some-slice6 "./slice/_slice-slug/slice.md" "Open slice"
-    permissions("Permissions"):::blurry
+    permissions("Permissions"):::upcoming
     click permissions "./slice/_slice-slug/slice.md" "Open slice"
     deletion("Deletion"):::refined
     click deletion "./slice/_slice-slug/slice.md" "Open slice"
@@ -36,15 +37,15 @@ flowchart TB
 
     %% Wave overview
     wave1
-    class wave1 done_wave
+    class wave1 accepted_wave
     wave2
-    class wave2 in_review_wave
+    class wave2 attention_wave
     wave3
-    class wave3 blurry_wave
+    class wave3 working_wave
     wave4
-    class wave4 refined_wave
+    class wave4 working_wave
     wave5
-    class wave5 blurry_wave
+    class wave5 planned_wave
 
     %% Wave content
     subgraph wave1["wave1"]
@@ -75,28 +76,40 @@ flowchart TB
     %% final wave all above plus %%
     deletion
 
-    %% slice states %%
-    classDef blurry fill:#301B22,stroke:#B83A48,stroke-width:3px
-    classDef refined fill:#1A1A1A,stroke:#777D89,stroke-width:3px
-    classDef executing fill:#352719,stroke:#FF850A,stroke-width:3px
-    classDef done fill:#1B3029,stroke:#2D936C,stroke-width:3px
-    classDef escalated fill:#301B22,stroke:#B83A48,stroke-width:3px
-    
+    class frontend,styling attention
+    class permissions escalated
+    class api-contracts,frontend,endpoint key_slice
+
+    %% slice progress and overlays %%
+    classDef upcoming fill:#1A1A1A,stroke:#777D89,stroke-width:2px
+    classDef refined fill:#1E2D3C,stroke:#6495C4,stroke-width:2px
+    classDef running fill:#352719,stroke:#FF850A,stroke-width:2px
+    classDef done fill:#1B3029,stroke:#2D936C,stroke-width:2px
+    classDef attention stroke:#9B59D0,stroke-width:6px
+    classDef escalated stroke:#B83A48,stroke-width:6px
+    classDef key_slice stroke-width:6px,stroke-dasharray:7 4
+
     %% wave states %%
-    classDef blurry_wave fill:#26191D,stroke:#C47780
-    classDef refined_wave fill:#111111,stroke:#92969E,stroke-width:2px
-    classDef done_wave fill:#17251F,stroke:#68A88D
-    classDef in_review_wave fill:#261D16,stroke:#C99052
-    class horizon blurry_wave
+    classDef planned_wave fill:#111111,stroke:#92969E,stroke-width:2px
+    classDef working_wave fill:#261D16,stroke:#C99052,stroke-width:2px
+    classDef accepted_wave fill:#17251F,stroke:#68A88D,stroke-width:2px
+    classDef attention_wave fill:#251D2D,stroke:#B6A0D0,stroke-width:4px
 ```
 
-<!-- ⚠️ Human attention needed; use it alone for pending review, even if the
-slice is done. ✅ Done with no attention needed. Otherwise leave unmarked.
-Red is reserved for escalation. Do not include a visible legend.
-Replace the sample status list below with the objective's actual slice statuses. -->
-- ✅ Design Draft
-- ⚠️ Frontend — material review pending
-- Endpoint
+<!--
+Maintain one list of slices, nested by wave where useful.
+Slices have two status dots.
+First dot: ⚫ no attention, 🟣 developer approval or review, 🔴 escalation.
+Second: ⚪ upcoming/planned, 🔵 refined, 🟠 running/working or under assessment, 🟢 done/accepted.
+Waves have one status dot. Wave assessment is separate from slice review and objective acceptance.
+
+Examples (replace with the actual list, without a visible legend):
+- ⚪ [{planned wave}](#{its heading link})
+  - 🟣🔵 [{refined slice needs approval}]({its task.md})
+  - 🟣🟢 [**{Key slice awaiting result review}**]({its task.md})
+- 🟣 [{wave awaiting assessment}](#{its heading link})
+  - 🔴🟠 [{running slice escalated}]({its task.md})
+-->
 
 ## Wave {wave name}
 ### Review
