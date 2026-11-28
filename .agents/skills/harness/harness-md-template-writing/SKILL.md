@@ -16,8 +16,6 @@ This illustrates where to put guidance, not which sections an artifact needs:
 ```md
 ---
 # Document the frontmatter contract.
-# Use multiline YAML for descriptions and other long text blocks.
-# aim for 80 characters per line, with a 110-character maximum.
 description: |-
     <description>
 <some-key>: <some value> # Use <placeholder> in YAML values and {placeholder} in comments.

@@ -121,7 +121,7 @@ Capacity determines when a ready slice can be assigned, not whether it is ready.
 Run independent slices concurrently when capacity and workspace boundaries permit.
 Do not duplicate an active assignment or run overlapping changes without a safe integration arrangement.
 
-Choose a worker suited to the task: `coding/change-worker` for scoped code changes, `coding/spike-worker` for technical experiments, or `tasker` as the general fallback.
+Choose a worker agent by the assignment's domain, outcome and task type.
 Provide the task document, relevant objective context, prerequisite outputs, workspace/ref, and boundaries.
 Ask the worker to return the outcome and its location, verification evidence, and any blocker requiring a decision.
 Standalone deliverables belong in their designated location or alongside the task if none is specified; do not require a result file solely to close a task.
