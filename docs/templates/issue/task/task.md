@@ -1,6 +1,5 @@
 ---
-name: <task name>
-task-type: <task|change|spike|investigation|research>
+# common task frontmatter. See skill `harness-task-types`
 ---
 <!--
 Use this document to define the work; keep it current, not a progress log.

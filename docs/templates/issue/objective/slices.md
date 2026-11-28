@@ -21,9 +21,9 @@ flowchart TB
     click endpoint "./slice/_slice-slug/slice.md" "Open slice"
     styling("Styling"):::refined
     click styling "./slice/_slice-slug/slice.md" "Open slice"
-    some-slice6("Slice 6"):::upcoming
+    some-slice6("Slice 6"):::unshaped
     click some-slice6 "./slice/_slice-slug/slice.md" "Open slice"
-    permissions("Permissions"):::upcoming
+    permissions("Permissions"):::unshaped
     click permissions "./slice/_slice-slug/slice.md" "Open slice"
     deletion("Deletion"):::refined
     click deletion "./slice/_slice-slug/slice.md" "Open slice"
@@ -81,7 +81,7 @@ flowchart TB
     class api-contracts,frontend,endpoint key_slice
 
     %% slice progress and overlays %%
-    classDef upcoming fill:#1A1A1A,stroke:#777D89,stroke-width:2px
+    classDef unshaped fill:#1A1A1A,stroke:#777D89,stroke-width:2px
     classDef refined fill:#1E2D3C,stroke:#6495C4,stroke-width:2px
     classDef running fill:#352719,stroke:#FF850A,stroke-width:2px
     classDef done fill:#1B3029,stroke:#2D936C,stroke-width:2px
@@ -89,7 +89,7 @@ flowchart TB
     classDef escalated stroke:#B83A48,stroke-width:6px
     classDef key_slice stroke-width:6px,stroke-dasharray:7 4
 
-    %% wave states %%
+    %% Wave states
     classDef planned_wave fill:#111111,stroke:#92969E,stroke-width:2px
     classDef working_wave fill:#261D16,stroke:#C99052,stroke-width:2px
     classDef accepted_wave fill:#17251F,stroke:#68A88D,stroke-width:2px
@@ -100,7 +100,7 @@ flowchart TB
 Maintain one list of slices, nested by wave where useful.
 Slices have two status dots.
 First dot: ⚫ no attention, 🟣 developer approval or review, 🔴 escalation.
-Second: ⚪ upcoming/planned, 🔵 refined, 🟠 running/working or under assessment, 🟢 done/accepted.
+Second: ⚪ unshaped/upcoming, 🔵 refined, 🟠 running/working or under assessment, 🟢 done/accepted.
 Waves have one status dot. Wave assessment is separate from slice review and objective acceptance.
 
 Examples (replace with the actual list, without a visible legend):

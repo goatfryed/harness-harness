@@ -1,11 +1,10 @@
 ---
-status: <blurry|refined|approved|executing|done|escalated>
+# common task frontmatter. See skill `harness-task-types`
 git:
+    worktree: <path to worktree>
     # Prefer {branch}[#{sha8}] over {sha}
     base: <ref>
     work: <ref>
-dependencies:
-    - <slice>
 ---
 <!--
 Use this document to define the work; keep it current, not a progress log.
