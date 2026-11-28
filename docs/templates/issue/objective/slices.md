@@ -107,6 +107,8 @@ Examples (replace with the actual list, without a visible legend):
 - ⚪ [{planned wave}](#{its heading link})
   - 🟣🔵 [{refined slice needs approval}]({its task.md})
   - 🟣🟢 [**{Key slice awaiting result review}**]({its task.md})
+  - ⚫🟢 [{slice with a result artifact}]({its task.md}) — [result]({its single result artifact})
+  - ⚫⚪ [{withdrawn slice}]({its task.md}) — {short, extraordinary status info. e.g. withdrawn}
 - 🟣 [{wave awaiting assessment}](#{its heading link})
   - 🔴🟠 [{running slice escalated}]({its task.md})
 -->
