@@ -44,6 +44,11 @@ flowchart TB
 Read `objective.md`, `slices.md` if present, and the affected task documents.
 Choose the next slices based on the objective, the current project state, and what earlier slices revealed.
 
+First identify the next key outcome and the slice that would deliver it.
+Identify what blocks that slice before shaping supporting slices or solutions.
+If the key outcome is unclear, surface the question to the Driver.
+Revisit the key slice and its blockers as the objective or evidence evolves; do not plan distant work in detail.
+
 Start breadth-first: select work that establishes the core paths across the key aspects of the objective.
 Honor requirements and constraints that already apply to those slices.
 
@@ -98,7 +103,7 @@ The verification must not introduce requirements that the task itself does not h
 
 Do not rewrite the scope of in-flight or completed work.
 Flag proposed changes and their impact in the handback.
-Let the Driver settle how to handle the existing assignment before you revise it or define follow-up work.
+Let the Driver coordinate how to handle the existing assignment, including escalating scope decisions to the developer as needed, before you revise it or define follow-up work.
 
 ## Review actionable slices
 

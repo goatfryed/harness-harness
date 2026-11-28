@@ -76,6 +76,9 @@ flowchart TB
 Keep `objective.md` current.
 In the slice records, update only execution bookkeeping: approvals, assignments, status, blockers, result references, and wave assessments.
 Leave task creation and changes to slice scope, dependencies, verification criteria, and the horizon to the Slicer.
+Do not independently decide or change task scope through coordination or assignment instructions.
+Route scope questions to the Slicer or worker as appropriate, and escalate material choices or approvals to the developer.
+Respect decisions and boundaries the developer has already set; leave choices within the agreed scope to the responsible worker.
 
 On each worker result or blocker, check it against the assigned scope and completion criteria.
 Mark the slice complete only when the outcome is available for dependents and supported by verification evidence.
