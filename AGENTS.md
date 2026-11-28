@@ -1,11 +1,6 @@
 # AGENTS.md
+
 ## Shared terminology
-
-### Writing
-
-- **Progress-focused:** Mgmt-focused, adhd-friendly writing style. Lead with what matters now.
-Restrict to context, constraints, and evidence readers need to act, decide, or challenge the conclusion.
-Keep the text easy to scan.
 
 ### Session roles
 
@@ -22,12 +17,6 @@ Keep the text easy to scan.
 When asking for human input, name the role and what you need: a developer decision, artist feedback, or designer sign-off.
 Ask for approval only from the role that owns that decision.
 
-### Work units
-
-- **Objective:** An evolving goal that may start out fuzzy and span several tasks.
-- **Task:** A bounded assignment with a concrete expected outcome.
-- **Slice:** A task that advances an objective.
-
 ### Agent roles
 
 These roles describe the work an agent takes on, not its name.
@@ -39,13 +28,58 @@ An agent can fill more than one role.
 - **Controller:** Coordinates work by assigning it, tracking results, and escalating decisions.
 - **Worker:** Delivers the outcome of a bounded assignment.
 
+### Work units
+
+- **Objective:** An evolving goal that may start out fuzzy and span several tasks.
+- **Task:** A bounded assignment with a concrete expected outcome.
+- **Slice:** A task that advances an objective.
+
+## Methodology
+
+### Consent-based prototyping
+
+Treat a draft, prototype, proof of concept, spike, or similar proposal as good enough to use
+unless developer review, reasoning or evidence raises a material objection.
+Defined acceptance requirements and approval gates apply on top.
+
+Only search for evidence of material objection, such as better alternatives or common issues,
+when asked to challenge or assess the approach. Do not require proof that the choice is the best.
+
+## Writing
+
+### Styles
+
+- **Progress-focused:** Mgmt-focused, adhd-friendly writing style. Lead with what matters now.
+  Restrict to context, constraints, and evidence readers need to act, decide, or challenge the conclusion.
+  Keep the text easy to scan.
+
+### Formatting
+
+- Use multiline YAML for descriptions and other long text blocks.
+  Aim for 80 characters per line in multiline YAML, with a 110-character maximum.
+- In Markdown bodies, aim for 130 characters per line; wrap at clauses first, then subclauses.
+
 ## Subagent clarification
 
-As a subagent, when you need clarification directly from the developer, first send a
-short update referencing the relevant material and saying the developer is
-being consulted, then use the question tool.
+As a subagent, when you need clarification directly from the developer,
+first send a short update referencing the relevant material and saying the developer is being consulted,
+then use the question tool.
 
 As a agent delegating to a subagent, confirm developer approvals forwarded from a subagent with the developer.
+
+## Verification
+
+- Choose relevant verification in proportion to the risk of the change.
+  Report what was checked, failures, and material areas left unverified.
+- **Production code:** By default, perform appropriate full validation, including tests and lint,
+  except for shell scripts as noted below.
+- **Shell scripts:** By default, lint only, even when they are production code.
+- **Other material:** By default, use direct review only.
+- Explicit developer requests can authorize additional checks; stricter task constraints still apply.
+  If provided tooling or instructions do not support systematic verification for the material,
+  propose a verification method and confirm it with the developer.
+  Never run scripted ad hoc validation without approval.
+
 
 ## Project checkouts and worktrees
 
@@ -60,19 +94,6 @@ Use one worktree per independently integrated change, not per agent.
 Read-only investigations can use an existing checkout.
 
 Keep slice worktrees alongside the primary checkout and name them `src/{project}.{slice-slug}`.
-When assigning work, record the checkout path and starting commit so the developer can inspect and compare changes while work is in progress.
+When assigning work, record the checkout path and starting commit
+so the developer can inspect and compare changes while work is in progress.
 Keep the worktree until the result is integrated or the developer confirms it can be removed.
-
-## Verification
-
-- Choose relevant verification in proportion to the risk of the change.
-  Report what was checked, failures, and material areas left unverified.
-- **Production code:** By default, perform appropriate full validation,
-  including tests and lint, except for shell scripts as noted below.
-- **Shell scripts:** By default, lint only, even when they are production code.
-- **Other material:** By default, use direct review only.
-- Explicit developer requests can authorize additional checks; stricter task
-  constraints still apply. If provided tooling or instructions do not support
-  systematic verification for the material, propose a verification method and
-  confirm it with the developer. Never run scripted ad hoc validation without
-  approval.
