@@ -1,22 +1,34 @@
 ---
 name: harness-task-types
 description: |-
-  Choose a task type and template by the purpose of a bounded assignment.
+  General task creation guidance. Documents task types and contracts.
+  Use when you create a new task to deliver a bounded outcome.
+  Includes sub-types change, investigation, spike, research
 ---
 
 # Task types
+Tasks  re loosly structured, non-trivial described, substantial work assignments presented by a task material that describes the requirements and context.
 
 Choose the most specific type that fits the assignment's purpose.
 
 | Type | Purpose | Template |
 | --- | --- | --- |
-| `task` | Deliver a bounded outcome that does not fit a more specific type, such as an interview or documentation update. | `docs/templates/issue/task/task.md` |
-| `change` | Deliver a code change. | `docs/templates/issue/task/change.task.md` |
-| `investigation` | Answer a bounded question from existing evidence, such as inspecting project source, without changing the project. | `docs/templates/issue/task/task.md` |
-| `spike` | Resolve a bounded uncertainty through an experiment or project change, with a specific question or outcome and expected evidence. | `docs/templates/issue/task/task.md` |
-| `research` | Answer a research question by gathering and synthesizing relevant sources, assessing their credibility and reporting uncertainty. | `docs/templates/issue/task/task.md` |
+| `task` | Deliver a bounded outcome that does not fit a more specific type. | [default template](/docs/templates/issue/task/task.md) |
+| `change` | Deliver a change of version controlled, governed project material. | [change template](/docs/templates/issue/task/change.task.md) |
+| `investigation` | Answer a bounded question from existing evidence, such as inspecting project source, without changing the project. | default template |
+| `spike` | Resolve a bounded uncertainty through an experiment or project change, with a specific question or outcome and expected evidence. | default template |
+| `research` | Answer a research question by gathering and synthesizing relevant sources, assessing their credibility and reporting uncertainty. | default template |
 
-Set `task-type` to the chosen type when using the shared template.
 Choose investigation when existing evidence can answer the question without an experiment or project change; choose a spike when either is needed.
 Choose research when the assignment calls for synthesis and assessment of sources rather than a focused inspection of existing evidence.
 Use `task` only when no more specific purpose applies.
+
+## Metadata
+Add the following meta data to all tasks' frontmatter block
+```yaml
+task-type: <task type>
+status: <unshaped|refined|approved|running|done|accepted|escalated>
+# if any dependencies
+dependencies:
+    - <slice-slug>: <brief relation>
+```
