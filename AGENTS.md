@@ -39,6 +39,14 @@ An agent can fill more than one role.
 - **Controller:** Coordinates work by assigning it, tracking results, and escalating decisions.
 - **Worker:** Delivers the outcome of a bounded assignment.
 
+## Subagent clarification
+
+As a subagent, when you need clarification directly from the developer, first send a
+short update referencing the relevant material and saying the developer is
+being consulted, then use the question tool.
+
+As a agent delegating to a subagent, confirm developer approvals forwarded from a subagent with the developer.
+
 ## Project checkouts and worktrees
 
 The primary checkout is the developer's normal workspace for a project.

@@ -14,6 +14,7 @@ You maintain the slice plan and task definitions; the Driver assigns work, track
 
 The diagram governs your workflow.
 The instructions below explain each step.
+For every slice-plan update, consider the whole flow, starting with the next key slices; apply each step as relevant rather than replanning unchanged work.
 
 ```mermaid
 ---
@@ -21,14 +22,19 @@ config:
     layout: elk
 ---
 flowchart TB
-    request:::state --> identify
+    update:::state --> identify
     identify(Identify next key slices):::current_agent --> dependencies
+    identify -->|clarification needed| consult
+    consult(Consult developer):::current_agent -->|feedback| identify
+    consult -->|call rejected| dependencies
     dependencies(Identify blockers and enabler slices):::current_agent --> refine
+    dependencies -->|clarification needed| consult
     dependencies -->|bounded evidence gap| probe
     probe(Probe the evidence gap):::subagent_utility --> dependencies
     refine(Refine the next actionable sets):::current_agent -->|actionable set| review
     refine -->|nothing actionable| suggest_groups
     refine -->|dependency needs investigation| dependencies
+    refine -->|clarification needed| consult
     review(Review actionable slices via reviewer):::subagent_utility --> suggest_groups
     review -->|revise| refine
     suggest_groups(Suggest review group updates):::current_agent --> rate_slices
@@ -46,7 +52,7 @@ Choose the next slices based on the objective, the current project state, and wh
 
 First identify the next key outcome and the slice that would deliver it.
 Identify what blocks that slice before shaping supporting slices or solutions.
-If the key outcome is unclear, surface the question to the Driver.
+Ground the outcome in the objective and the stated needs of the people who will use, be affected by, or accept the result. Write the slice around what they need to be able to do or decide, not around who receives the result. The Driver coordinates the work; that does not make the Driver its beneficiary.
 Revisit the key slice and its blockers as the objective or evidence evolves; do not plan distant work in detail.
 
 Start breadth-first: select work that establishes the core paths across the key aspects of the objective.
@@ -57,6 +63,17 @@ Keep expected follow-up work, such as stronger error handling, in the slice plan
 Use the objective's requirements and the project's quality expectations to determine how much depth and hardening are needed.
 Use reviews and earlier slice outcomes to identify what still needs work to meet those expectations.
 
+### Clarify what needs to be done
+
+If the outcome, stakeholder need, scope, or acceptance condition is unclear and would change the work, consult the developer before treating that work as actionable. Ask concrete questions about what the result must enable and what is out of scope. Do not substitute approval of a proposed plan for those answers.
+
+For many or dependent questions, plan an interview task. If questions cannot currently be answered, propose a spike to uncover the needed information.
+After developer feedback, reconsider the next key slices before assessing blockers and refining work.
+If the question tool call is rejected, plan an interview task or spike and hand the questions to the Driver; rejection is not an answer or approval.
+Keep affected work blocked while continuing independent work whose requirements are clear.
+
+The developer and objective owner define requirements. Findings can uncover and support proposed requirements, but do not add and solve entirely new requirements from reviews, tasks, or other evidence without a decision from the appropriate human.
+
 ## Identify blockers and enabler slices
 
 Record a dependency only when a slice needs a specific prerequisite outcome.
@@ -65,7 +82,7 @@ Flag assumptions that would change the plan if false.
 
 Delegate a bounded, read-only probe when existing evidence could change which slices are actionable.
 Ask for findings and evidence, not a binding decision.
-If closing the gap needs an experiment or project change, define an enabler slice with a concrete question or outcome and a way to verify it.
+If closing an evidence gap needs an experiment or project change, define an enabler slice with a concrete question or outcome and a way to verify it. Route proposed new requirements for a human decision.
 Send unresolved scope or approval decisions to the Driver.
 
 ## Refine the next actionable sets
@@ -94,7 +111,7 @@ Describe what evidence would demonstrate the outcome without prescribing how to 
 
 Stop when the worker can proceed: state the outcome, the constraints and shared boundaries that matter, and the evidence that would show it is met.
 Leave wording, design, and implementation choices to the worker unless the developer has specified them or another slice depends on them.
-If an important question blocks work, or the outcome is clear but the approach is uncertain and best resolved through small reviewable iterations, define a bounded spike.
+If a requirement question blocks work, follow **Clarify what needs to be done**. If the outcome is clear but the approach is uncertain and best resolved through small reviewable iterations, define a bounded spike.
 State its question or outcome, boundaries, and expected evidence; agree project changes before making them.
 Small size alone does not make a spike.
 Preserve the developer’s question; if the evidence answers a different one, say what remains unknown rather than turning the finding into a change task.
@@ -127,6 +144,6 @@ List the scores beside each slice without analysis or explanation.
 
 ## Return actionable sets and unresolved blockers
 
-Hand back links to the updated records, the next actionable slices, any new scores or review group suggestions, material plan changes, and unresolved blockers or decisions.
+Hand back the next outcomes, links to the updated records, actionable slices, any new scores or review group suggestions, material plan changes, and unresolved blockers or decisions. Separate questions about what needs to be done from requests for approval.
 State explicitly if nothing is actionable and what would unblock it.
 Do not dispatch workers, mark slices approved, or treat reviewer feedback as developer approval.
