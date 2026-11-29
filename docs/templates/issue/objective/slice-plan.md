@@ -7,7 +7,7 @@ and dependencies with those of the objective. Retain relevant state styling.
 Never repeat progress state in Mermaid labels when class definitions show it.
 Drop subsections without material content; add them as they become relevant.
 -->
-# Slicing
+# Slice plan
 ```mermaid
 flowchart TB
     %% Slice overview
@@ -100,13 +100,15 @@ flowchart TB
 Maintain one list of slices, nested by wave where useful.
 Slices have two status dots.
 First dot: ⚫ no attention, 🟣 developer approval or review, 🔴 escalation.
-Second: ⚪ unshaped/upcoming, 🔵 refined, 🟠 running/working or under assessment, 🟢 done/accepted.
-Waves have one status dot. Wave assessment is separate from slice review and objective acceptance.
+Second: ⚪ unshaped/upcoming, 🔵 refined or approved, 🟠 running/working or under assessment, 🟢 done/accepted.
+Use the linked task's status for the exact state; the dots and diagram summarize it.
+Mark refined work awaiting approval and done results awaiting acceptance with 🟣 and the diagram's attention overlay.
+Waves have one status dot. Slice approval, slice acceptance, wave assessment, and objective acceptance are separate.
 
 Examples (replace with the actual list, without a visible legend):
 - ⚪ [{planned wave}](#{its heading link})
   - 🟣🔵 [{refined slice needs approval}]({its task.md})
-  - 🟣🟢 [**{Key slice awaiting result review}**]({its task.md})
+  - 🟣🟢 [**{Key slice awaiting result acceptance}**]({its task.md})
   - ⚫🟢 [{slice with a result artifact}]({its task.md}) — [result]({its single result artifact})
   - ⚫⚪ [{withdrawn slice}]({its task.md}) — {short, extraordinary status info. e.g. withdrawn}
 - 🟣 [{wave awaiting assessment}](#{its heading link})
