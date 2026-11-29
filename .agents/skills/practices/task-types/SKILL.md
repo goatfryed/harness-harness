@@ -1,5 +1,5 @@
 ---
-name: harness-task-types
+name: task-types
 description: |-
   General task creation guidance. Documents task types and contracts.
   Use when you create a new task to deliver a bounded outcome.

@@ -1,5 +1,5 @@
 ---
-# common task frontmatter. See skill `harness-task-types`
+# common task frontmatter. See skill `task-types`
 git:
     worktree: <path to worktree>
     # Prefer {branch}[#{sha8}] over {sha}

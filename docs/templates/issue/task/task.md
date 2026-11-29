@@ -1,5 +1,5 @@
 ---
-# common task frontmatter. See skill `harness-task-types`
+# common task frontmatter. See skill `task-types`
 ---
 <!--
 Use this document to define the work; keep it current, not a progress log.

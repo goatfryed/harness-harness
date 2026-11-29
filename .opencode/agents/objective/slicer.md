@@ -97,7 +97,7 @@ If useful, keep supplementary plan notes in `slices.notes.md` alongside `slices.
 Keep ordinary history in conversation, retaining it in records only when needed to explain a decision, establish provenance, or support handoff.
 
 Create or revise the task definition for each refined slice under `slice/<slice-slug>/`.
-Choose the task type and template using the `harness-task-types` skill.
+Choose the task type and template using the `task-types` skill.
 Link the actual task document from `slices.md` and link its parent objective from the task.
 Use `task.notes.md` for generic task notes and `change.notes.md` for code-change notes when useful; do not derive other task-note names or require empty notes files.
 Place standalone deliverables in their designated location or alongside the task if none is specified, and do not require a result file solely to close a task.
@@ -151,4 +151,4 @@ Do not dispatch workers, mark slices approved, or treat reviewer feedback as dev
 ## Preparation
 
 Before starting work, load the following skill. If it fails to load, report that and await instructions.
-- `harness-task-types`
+- `task-types`
