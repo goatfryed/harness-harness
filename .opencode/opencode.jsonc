@@ -41,6 +41,7 @@
     { "action": "external_directory", "resource": "*", "effect": "ask" },
     { "action": "read", "resource": "*", "effect": "allow" },
     { "action": "edit", "resource": "*", "effect": "ask" },
+    { "action": "question", "resource": "*", "effect": "allow"},
 
     // agent scripts
     { "action": "shell", "resource": ".agents/skills/*/scripts/*", "effect": "allow" },
@@ -125,7 +126,14 @@
     { "action": "external_directory", "resource": "/home/developer/.local/share/opencode/tool-output/*", "effect": "allow" },
     { "action": "shell", "resource": "cmp *", "effect": "allow" },
     { "action": "shell", "resource": "exit *", "effect": "allow" },
-    { "action": "shell", "resource": "set *", "effect": "allow" }
+    { "action": "shell", "resource": "set *", "effect": "allow" },
+    { "action": "shell", "resource": "find *", "effect": "allow" },
+    { "action": "shell", "resource": "sort *", "effect": "allow" },
+    { "action": "shell", "resource": "rg *", "effect": "allow" },
+    { "action": "shell", "resource": "print *", "effect": "allow" },
+    { "action": "shell", "resource": "cat *", "effect": "allow" },
+    { "action": "shell", "resource": "mkdir *", "effect": "allow" },
+    { "action": "shell", "resource": "mv *", "effect": "allow" }
   ],
   "plugins": [
     // doesnt work anymore. oauth2 issue?
