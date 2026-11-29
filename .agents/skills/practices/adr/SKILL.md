@@ -24,7 +24,9 @@ An objective, task, or notes may be sufficient for a decision local to that work
 Discuss uncertain cases with the developer.
 
 Create and maintain ADRs following the template below.
-Use the project's conventions for where records belong; if unclear, agree on a location with the developer.
+Find the applicable ADR locations and their scope in the project README, `AGENTS.md`, or a skill defining project
+layout. Use the location appropriate to the decision, including any distinct location for objective-specific
+decisions. Respect project conventions; if the location is unclear, agree on one with the developer.
 Keep records current as decisions or their context change.
 
 ## Challenge a decision

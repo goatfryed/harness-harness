@@ -12,6 +12,10 @@ description: |-
 Choose placement by the instruction's audience, purpose, and required availability,
 not by its length or which artifact mentions it first.
 
+Check for ADRs that apply to the instructions being written.
+Direct readers to use these applicable ADRs and reference them.
+Briefly explain their relevance or summarize the key outcome when it is short.
+
 ### Options
 
 **Command** is an explicit, repeatable entry point for a request, optionally with arguments.  

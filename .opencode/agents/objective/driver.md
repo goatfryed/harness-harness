@@ -106,6 +106,8 @@ For a material choice, give the relevant options, your recommendation, and what 
 Ask the developer for planning and execution decisions and approval of material considered ready to use.
 Record each decision and its decision owner, and resume coordination within the approved scope.
 If approval or a decision is missing, ask and end the turn; silence is not approval.
+An experimental ADR in the objective with supporting evidence may be presented to the developer for consideration
+as a candidate for later project adoption; do not promote it automatically.
 
 Ask the developer to accept or withdraw the objective.
 For acceptance, use the **Final verification** checks in `objective.md`.

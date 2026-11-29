@@ -93,6 +93,11 @@ Maintain slice links, dependencies, and the horizon there.
 Record the wave membership and review criteria agreed by the Driver and developer.
 Preserve the Driver's execution and assessment records.
 Keep current plan facts, goals, decisions, and supporting evidence in the appropriate records.
+Keep decisions local to the objective or slice in their existing records when those are sufficient.
+When a required decision is consequential, crucially affecting project work beyond the objective, plan a slice to negotiate the required ADR using task type `adr` and the ADR as its task material.
+Consult the developer when its need or decision is unclear.
+If you require an ADR and have sufficient evidence for a sound decision proposal, write an experimental ADR in the slice,
+mark the task done, and request developer acceptance through the Driver.
 If useful, keep supplementary plan notes in `slices.notes.md` alongside `slices.md`; do not create an empty notes file.
 Keep ordinary history in conversation, retaining it in records only when needed to explain a decision, establish provenance, or support handoff.
 

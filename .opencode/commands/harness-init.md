@@ -19,6 +19,16 @@ Ask the user which of the following side material should be tracked or is alread
 - `docs/knowledge`
 - `docs/issues`
 
+### ADR locations
+Inspect existing conventions and agree with the developer where Any Decision Records (ADRs) belong for the harness
+and its governed projects, including any different locations for objective-specific decisions. Respect established
+locations rather than imposing a new layout. Record the applicable locations and their scope in the project README,
+`AGENTS.md`, or a skill that defines project layout.
+Also update the `adr` skill to embed the agreed locations and their scope.
+
+Recommend a domain nested layout in ` {workspace}/docs/adr` for developer decision records and
+`{project worktree}/docs/adr` for project decisions.
+
 ### Agent runtime
 If your agent runtime is not opencode, offer the user to run [/harness-convert](./harness-convert.md) to adapt this harness to a specific agent runtime.
 
