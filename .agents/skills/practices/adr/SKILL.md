@@ -1,10 +1,9 @@
 ---
 name: adr
 description: |-
-  Capture and maintain durable records of consequential project decisions
-  that affect work beyond the immediate task. Use when drafting, editing,
-  reviewing, or revising a decision record, or when material friction or
-  evidence challenges a recorded decision.
+  Create, maintain, or challenge an ADR (Any Decision Record).
+  Use when recording a consequential project decision or addressing material
+  friction or evidence that challenges one.
 ---
 
 # Decision records
@@ -35,19 +34,11 @@ and discuss the issue and a way forward with the developer.
 Give a standard greater weight without treating it as immune to challenge.
 Do not seek objections solely to prove that a decision is the best.
 
-## Status
-
-- **Draft:** Available to use where it fits and open to refinement.
-- **Adopted:** In use; it need not progress to another status.
-- **Standard:** A decision the project has high confidence is the best fit for its intended scope.
-  It carries greater weight when challenged or in conflict.
-- **Superseded:** Replaced by a later decision.
-
 ## Template
 
 ```markdown
 ---
-status: <draft|adopted|standard|superseded>
+adoption-status: <draft|experimental|adopted|standard|superseded>
 ---
 <!--
 Record a consequential decision that affects work beyond its immediate context.
@@ -56,7 +47,8 @@ to understand, apply, and revisit the decision.
 Remove instructional comments and replace placeholders in the completed record.
 Keep all sections. State `None` where there is no material content; distinguish
 unknown information from known absence. Add sections when useful.
-Preserve the decision and rationale when it is superseded, and link its replacement.
+When superseded, keep the record if useful for context or references and link
+its replacement; otherwise, version control can preserve its history.
 -->
 
 # {Decision title}

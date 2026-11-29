@@ -34,6 +34,19 @@ An agent can fill more than one role.
 - **Task:** A bounded assignment with a concrete expected outcome.
 - **Slice:** A task that advances an objective.
 
+### Project material
+
+- **ADR (Any Decision Record):** A record of a consequential decision affecting project work beyond the immediate task.
+  Broader than an architecture decision record, it can cover any project matter.
+- **Adoption status:** How the project regards an artifact:
+  - `draft`: Available to use where it fits; still being shaped.
+  - `experimental`: In use as a trial; experience may change it.
+  - `adopted`: A project choice in use; it can remain adopted indefinitely.
+  - `standard`: The project has high confidence it is the best fit for it intended scope.
+  It carries greater weight when challenged or in conflict.
+  - `superseded`: Replaced by a later artifact. Keep it when useful for context or references;
+  otherwise, version control presevers it.
+
 ## Methodology
 
 ### Consent-based prototyping
