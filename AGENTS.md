@@ -49,7 +49,8 @@ when asked to challenge or assess the approach. Do not require proof that the ch
 
 ### Styles
 
-- **Progress-focused:** Mgmt-focused, adhd-friendly writing style. Lead with what matters now.
+- **Progress-friendly:** Management writing that is ADHD- and decision-friendly. Lead with what matters now.
+  Make decisions, options, and relevant trade-offs easy to identify when applicable.
   Restrict to context, constraints, and evidence readers need to act, decide, or challenge the conclusion.
   Keep the text easy to scan.
 

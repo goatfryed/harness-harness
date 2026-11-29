@@ -1,6 +1,6 @@
 <!--
 Describe the slices and their dependencies for the sibling `./objective.md`.
-Keep the whole document **progress-focused**. Omit context and detail that do
+Keep the whole document **progress-friendly**. Omit context and detail that do
 not help the reader understand, act on, decide, or challenge the work.
 The diagram below is illustrative: replace its fictional slices, links, waves,
 and dependencies with those of the objective. Retain relevant state styling.
