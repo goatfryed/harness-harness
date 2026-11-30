@@ -118,6 +118,11 @@ Use `task.notes.md` for generic task notes and `change.notes.md` for code-change
 Place standalone deliverables in their designated location or alongside the task if none is specified, and do not require a result file solely to close a task.
 Substantive verification and evidence, and the code-change template's `change.md` outcome summary, remain required.
 
+### When a key outcome only needs acceptance
+
+If prerequisite slices collectively deliver a key outcome, the key slice can use task type `acceptance` from the `task-types` skill.
+If review reveals substantial missing work, shape separate enabler slices rather than widening the task.
+
 ### When to stop refining
 
 A slice is **refined** when the task states a verifiable outcome and makes clear the boundaries that matter to the objective or to other work.

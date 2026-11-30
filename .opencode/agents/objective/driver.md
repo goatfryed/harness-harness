@@ -92,6 +92,9 @@ Return in-scope corrections to the responsible worker.
 For review questions, ask the worker to consult the developer using the question tool when available.
 If the worker cannot use the tool or a technical interruption prevents an answer, relay the question to the developer and pass the answer back.
 The Driver still coordinates and records formal result acceptance.
+For a task of type `acceptance`, coordinate the checks on the combined outcome and bring the evidence to the developer.
+Route small corrections within the approved assignment to a worker and recheck the updated outcome before requesting acceptance.
+If the developer identifies substantial enabling work, keep the acceptance task open and return the gap to the Planner.
 Send invalid assumptions, changed dependencies, or scope problems to the Planner and escalate material decisions to the developer.
 Pause affected work and seek renewed approval if the assignment materially changes; preserve accepted outcomes and coordinate follow-up work.
 Recompute slice readiness and wave eligibility after each result rather than waiting for a batch to finish.

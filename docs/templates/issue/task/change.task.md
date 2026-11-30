@@ -18,12 +18,10 @@ Drop subsections without material content; add them as they become relevant.
 <!-- Provide a management summary of the work and its purpose, as well as its outcome once resolved. -->
 
 ## Issue
-<!-- Describe the requested work using one or more stories. Follow these patterns
-closely, but adapt the wording when needed to keep it natural. -->
-<!--
-As {actor/benefactor}, I want {system} to {reaction/effect/observation}[, when {conditions}], so that {values}.
-Or:
-As {stakeholder}, I need {system} to {action}[, when {conditions}], so that I can {enabled responsibility}.
+<!-- Write a short management summary of the requested outcome, not the implementation.
+Identify who benefits, what outcome they get, where it applies and what is outside scope if material, and why it matters.
+Use natural wording. One useful pattern:
+As {beneficiary}, I need {observable outcome}[, when {conditions apply}], so that {value}.
 -->
 
 ## Requirements
