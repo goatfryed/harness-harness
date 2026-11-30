@@ -26,7 +26,7 @@
       "mode":"primary",
       "model": "openai/gpt-6.1-terra"
     },
-    "objective/slicer": {
+    "objective/planner": {
       "mode": "subagent",
       "model": "openai/gpt-6.2-sol"
     },
@@ -45,6 +45,7 @@
     { "action": "external_directory", "resource": "*", "effect": "ask" },
     { "action": "read", "resource": "*", "effect": "allow" },
     { "action": "edit", "resource": "*", "effect": "ask" },
+    { "action": "question", "resource": "*", "effect": "allow"},
 
     // agent scripts
     { "action": "shell", "resource": ".agents/skills/*/scripts/*", "effect": "allow" },
